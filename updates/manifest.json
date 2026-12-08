@@ -15,6 +15,12 @@
       "previousSHA256": null
     },
     {
+      "path": "assets/js-58a4721355b380e3b53f666250041c0662693ccdb72c2b2ab775139c2a9e9d5d.js",
+      "bytes": 320516,
+      "sha256": "58a4721355b380e3b53f666250041c0662693ccdb72c2b2ab775139c2a9e9d5d",
+      "previousSHA256": null
+    },
+    {
       "path": "assets/js-63259dc6a541ee9e094452e9608f78aa1ccfd8d725107e92679bc2d6aa55c516.js",
       "bytes": 285679,
       "sha256": "63259dc6a541ee9e094452e9608f78aa1ccfd8d725107e92679bc2d6aa55c516",
@@ -136,15 +142,45 @@
     },
     {
       "path": "index.html",
-      "bytes": 3529505,
-      "sha256": "b3c15c556ee4ac698aa8f781f64e0c1ab783dd02e120098e5699cb5460313c98",
+      "bytes": 3529794,
+      "sha256": "7b73f706f624ad9ac8efdc2171f52c080c7801e07fa3e339f6ab1a36dc0adef5",
       "previousSHA256": "6e5327381919138fd851a0c426632b38e665525c9cf0f73eb1e81014b3ac7e0b"
     },
     {
       "path": "runtime-manifest.json",
-      "bytes": 278898,
-      "sha256": "44c18022fb0bd5f07ffde2caf2a5bdc76c20fde3f638bfc7ee9983e973cab48a",
+      "bytes": 282027,
+      "sha256": "16186d6afa219accd4f34841fa8daadfb0df0bfb6c6891b597bb669082044b16",
       "previousSHA256": "ba5177453939671b60b3fc9dcff423f035da307afa885162e164cd90e25ba258"
+    },
+    {
+      "path": "sofa-room/bridge.css",
+      "bytes": 2381,
+      "sha256": "5b6809bf5a762481f4ed0e511ddd44adeb0aa08946cba268917ae4008f69cde7",
+      "previousSHA256": null
+    },
+    {
+      "path": "sofa-room/bridge.js",
+      "bytes": 12865,
+      "sha256": "77a282a9e6e3ddd4aace3edd70d4ef9ddbcad5ce9dea72430147a6e8e08e6258",
+      "previousSHA256": null
+    },
+    {
+      "path": "sofa-room/models.js",
+      "bytes": 5486,
+      "sha256": "b0f0be5555143826abda4755981d14b2a0c7d270dc46067e55b5db939a3dec17",
+      "previousSHA256": null
+    },
+    {
+      "path": "sofa-room/room-state.js",
+      "bytes": 5885,
+      "sha256": "f5469fe27d109586afdc801af5c498965506031e13866db3e2caa0d36aceb002",
+      "previousSHA256": null
+    },
+    {
+      "path": "sofa-room/vendor/GLTFLoader.js",
+      "bytes": 141419,
+      "sha256": "98c32e730a84bfb68d007d6ace20d3efa7f1a732e179c378f755560e1df24bd7",
+      "previousSHA256": null
     },
     {
       "path": "watkins-konsol/guard-config.js",
@@ -248,6 +284,7 @@
   "smokeTestFiles": [
     "assets/js-197bc56492f4dc45dd74debf6d674e162e2d922c1d2e27254ff74511593a0c40.js",
     "assets/js-344a391c4d4b3ad4e743192e5ba660e6363c958ea02f54624be73ed291b6c110.js",
+    "assets/js-58a4721355b380e3b53f666250041c0662693ccdb72c2b2ab775139c2a9e9d5d.js",
     "assets/js-63259dc6a541ee9e094452e9608f78aa1ccfd8d725107e92679bc2d6aa55c516.js",
     "assets/js-def52ad42fbd65e9bc374742ab1e0f47207ff523ae304db7448a0c25bded1a04.js",
     "cloud-customers/customer-cloud-config.js",
@@ -270,6 +307,11 @@
     "draft-products/draft-products.js",
     "index.html",
     "runtime-manifest.json",
+    "sofa-room/bridge.css",
+    "sofa-room/bridge.js",
+    "sofa-room/models.js",
+    "sofa-room/room-state.js",
+    "sofa-room/vendor/GLTFLoader.js",
     "watkins-konsol/guard-config.js",
     "watkins-konsol/index.html",
     "watkins-konsol/materials.js",

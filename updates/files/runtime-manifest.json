@@ -2,8 +2,8 @@
   "format": "somass-room-pages-runtime-v1",
   "publicPrefix": "/somass-room-planner/",
   "sourceTreeSHA256": "e293e30df2e8df696408ef63f188e4a5676893b8acc34fd6f3b01e8110f6aa67",
-  "exportTreeSHA256ExcludingManifest": "92a03ab6f4d6dec0044224c7b959d50b852840f26a45dac6362169bac816ea94",
-  "filesExcludingManifest": 1298,
+  "exportTreeSHA256ExcludingManifest": "bdd8dd009356cb692a7207defe469d1613fbd525035bcba49046a31c350b75cd",
+  "filesExcludingManifest": 1304,
   "geometryOrTextureContentChanged": true,
   "productGeometryOrTextureContentChanged": true,
   "exportOnlyChanges": [
@@ -4918,6 +4918,11 @@
       "sha256": "579470be3b0d8a153cd5a1cdc3615d63b9687cb44873b0d2550f4d98aaedaf4b"
     },
     {
+      "path": "assets/js-58a4721355b380e3b53f666250041c0662693ccdb72c2b2ab775139c2a9e9d5d.js",
+      "bytes": 320516,
+      "sha256": "58a4721355b380e3b53f666250041c0662693ccdb72c2b2ab775139c2a9e9d5d"
+    },
+    {
       "path": "assets/js-63259dc6a541ee9e094452e9608f78aa1ccfd8d725107e92679bc2d6aa55c516.js",
       "bytes": 285679,
       "sha256": "63259dc6a541ee9e094452e9608f78aa1ccfd8d725107e92679bc2d6aa55c516"
@@ -4983,14 +4988,14 @@
       "sha256": "2c544643749582387d1a87ab30d559237a2c0606a4c6ec0088fcb55c6778c927"
     },
     {
-      "path": "draft-models/models/fluted-sideboard.glb",
-      "bytes": 1693760,
-      "sha256": "c9a3dd6805d70cc24d20e24e1629ec9dbca57ea402328aba993de3b87592ef8e"
-    },
-    {
       "path": "draft-models/models.json",
       "bytes": 3077,
       "sha256": "b6ced3ca2b9f80747ca0559e58c999027d72ac54a320a9fb14f0d671d3704310"
+    },
+    {
+      "path": "draft-models/models/fluted-sideboard.glb",
+      "bytes": 1693760,
+      "sha256": "c9a3dd6805d70cc24d20e24e1629ec9dbca57ea402328aba993de3b87592ef8e"
     },
     {
       "path": "draft-models/previews/azora-chair.png",
@@ -5059,8 +5064,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 3529505,
-      "sha256": "b3c15c556ee4ac698aa8f781f64e0c1ab783dd02e120098e5699cb5460313c98"
+      "bytes": 3529794,
+      "sha256": "7b73f706f624ad9ac8efdc2171f52c080c7801e07fa3e339f6ab1a36dc0adef5"
     },
     {
       "path": "malzeme-studyosu.html",
@@ -6218,6 +6223,31 @@
       "sha256": "e5c4b84484ee4216e9373be99380320c25dd94805f99f0a805846f087636553f"
     },
     {
+      "path": "sofa-room/bridge.css",
+      "bytes": 2381,
+      "sha256": "5b6809bf5a762481f4ed0e511ddd44adeb0aa08946cba268917ae4008f69cde7"
+    },
+    {
+      "path": "sofa-room/bridge.js",
+      "bytes": 12865,
+      "sha256": "77a282a9e6e3ddd4aace3edd70d4ef9ddbcad5ce9dea72430147a6e8e08e6258"
+    },
+    {
+      "path": "sofa-room/models.js",
+      "bytes": 5486,
+      "sha256": "b0f0be5555143826abda4755981d14b2a0c7d270dc46067e55b5db939a3dec17"
+    },
+    {
+      "path": "sofa-room/room-state.js",
+      "bytes": 5885,
+      "sha256": "f5469fe27d109586afdc801af5c498965506031e13866db3e2caa0d36aceb002"
+    },
+    {
+      "path": "sofa-room/vendor/GLTFLoader.js",
+      "bytes": 141419,
+      "sha256": "98c32e730a84bfb68d007d6ace20d3efa7f1a732e179c378f755560e1df24bd7"
+    },
+    {
       "path": "tum-modeller.html",
       "bytes": 1990224,
       "sha256": "822de9e5ca80bf2a5df87b0cf0fe3e9785f9a9d3139883fadbaf2b224e38d4e8"
@@ -6618,7 +6648,7 @@
       "sha256": "f9d4da472d21998f41f679aeffd43c51d550c320e6c977d8af40f82383ed12be"
     }
   ],
-  "applicationRevision": "draft-breeze-20261125",
+  "applicationRevision": "room-sofa-bridge-20261208-v1",
   "customerWorkspaces": {
     "provider": "supabase",
     "mode": "shared",
@@ -6813,5 +6843,54 @@
       },
       "dimensionConfirmation": "user-confirmed-width-and-depth"
     }
-  ]
+  ],
+  "configuredSofaIntegration": {
+    "version": 1,
+    "sofaApplicationPublicPath": "/somass/sofa/",
+    "exportServicePublicPath": "/somass/sofa/room-export.html",
+    "persistedData": "Validated small configuration JSON, dimensions and labels; no GLB bytes.",
+    "snapshotRegistry": "modelContent.sofas",
+    "serverCompatibleSnapshotWire": "layouts[*][*].sofaRecord",
+    "existingCustomerPermissionsChanged": false,
+    "existingFurnitureGeometryOrMaterialsChanged": false,
+    "newStaticModelOrTextureFiles": 0,
+    "threeLoaderLicenseEmbeddedInJavaScript": true,
+    "publicSourceFiles": [
+      "index.html",
+      "assets/js-58a4721355b380e3b53f666250041c0662693ccdb72c2b2ab775139c2a9e9d5d.js",
+      "sofa-room/bridge.css",
+      "sofa-room/bridge.js",
+      "sofa-room/models.js",
+      "sofa-room/room-state.js",
+      "sofa-room/vendor/GLTFLoader.js"
+    ]
+  },
+  "configuredSofaIntegrationVerification": {
+    "changedBrowserReferencesResolve": true,
+    "changedBrowserReferences": [
+      "assets/js-1c6ef24b307aa998a225fc82366330240c852fb8bc670b4b98eefaaa64e6d83c.js",
+      "assets/js-579470be3b0d8a153cd5a1cdc3615d63b9687cb44873b0d2550f4d98aaedaf4b.js",
+      "assets/js-58a4721355b380e3b53f666250041c0662693ccdb72c2b2ab775139c2a9e9d5d.js",
+      "assets/js-dea34f91a2b7a0f165cc1292dfe61060cb943b663bd8983b131dba8b3413cf61.js",
+      "cloud-customers/customer-cloud-config.js",
+      "cloud-customers/vendor/supabase.js",
+      "draft-products/draft-products-registry.js",
+      "draft-products/draft-products.css",
+      "draft-products/draft-products.js",
+      "malzeme-studyosu.html",
+      "model-denetimi.html",
+      "model-inceleme.html",
+      "sofa-room/bridge.css",
+      "sofa-room/bridge.js",
+      "sofa-room/models.js",
+      "sofa-room/vendor/GLTFLoader.js",
+      "tum-modeller.html",
+      "watkins-konsol/"
+    ],
+    "missingChangedBrowserReferences": [],
+    "allPreExistingRuntimeRecordsRetained": true,
+    "allPreExistingNonIndexFilesByteExact": true,
+    "fullBaselineRestorePerformedLocally": false,
+    "fullBaselineRestoreAndDeltaChecksRequiredInGitHubActions": true
+  }
 }
