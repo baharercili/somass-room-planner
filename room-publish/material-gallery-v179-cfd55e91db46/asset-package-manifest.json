@@ -3,14 +3,14 @@
   "immutableAssetSetSHA256": "cfd55e91db469b076e2132cedf84294f6031b2fbcac882aa4302436c1a3a51c7",
   "publicPrefix": "/somass-room-planner/",
   "assetPathPrefix": "material-gallery-v179-cfd55e91db46/",
-  "expectedBaselineHeadSHA": "e8607b6e5ce2a1bda06275ce53fa05ca96b42453",
+  "expectedBaselineHeadSHA": "393b25ab88a47aa30882b01065c4bf607a1f1af6",
   "expectedBaselineManifest": {
     "path": "expected-baseline-runtime.json",
-    "bytes": 752574,
-    "sha256": "6cb351f46428cee1924fe27bdb75490293a64b8bb533f46d52fcd1e72eea5276"
+    "bytes": 753393,
+    "sha256": "b167e615b0dca206a6cd7123774b1199d2a954ad8929fafd72397f6e695bf0db"
   },
-  "expectedBaselineFiles": 1299,
-  "expectedBaselineBytes": 768063176,
+  "expectedBaselineFiles": 1305,
+  "expectedBaselineBytes": 768555146,
   "files": [
     {
       "path": "material-gallery-v179-cfd55e91db46/assets/material-gallery/v179/web-q94/colormax-262962001015/lighting/02-daylight.webp",
@@ -8239,8 +8239,8 @@
     }
   ],
   "maxSiteBytes": 1000000000,
-  "expectedFinalFiles": 2837,
-  "expectedFinalBytes": 987616891,
+  "expectedFinalFiles": 2843,
+  "expectedFinalBytes": 988108861,
   "sourcesUnchanged": true,
   "resizeCount": 0
 }
